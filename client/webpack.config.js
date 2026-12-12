@@ -50,9 +50,12 @@ module.exports = {
     },
     devServer: {
         historyApiFallback: true,
-        proxy: {
-            '/api': 'http://localhost:50000',
-        },
+        proxy: [
+            {
+                context: ['/api'],
+                target: 'http://localhost:50000',
+            }
+        ],
     },
     plugins: [
         new HtmlWebpackPlugin({

@@ -4,7 +4,7 @@
     "description": "I created this web app to serve those who utilize popular color-coded portion-control containers as their way of eating. Users can search and filter recipes by container color, meal category, dietary needs, etc. to gain inspiration on meal planning. Actual recipe ingredients and directions are not available; simply the container counts and source.",
     "main": "index.js",
     "engines": {
-        "node": "20.9.0",
+        "node": "20.20.0",
         "npm": "10.4.0"
     },
     "scripts": {
@@ -27,7 +27,7 @@
     "dependencies": {
         "concurrently": "^9.1.0",
         "express": "^4.17.3",
-        "mongoose": "^8.8.1",
+        "mongoose": "^9.13.4",
         "nodemon": "^3.1.7"
     }
 }

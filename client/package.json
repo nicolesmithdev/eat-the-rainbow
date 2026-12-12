@@ -4,7 +4,7 @@
     "description": "",
     "main": "index.js",
     "engines": {
-        "node": "20.9.0",
+        "node": "20.20.0",
         "npm": "10.4.0"
     },
     "homepage": "https://etr.nicolesmith.dev",
@@ -57,7 +57,7 @@
         "sass-loader": "^16.0.7",
         "style-loader": "^4.0.0",
         "webpack": "^5.76.2",
-        "webpack-cli": "^4.10.0",
-        "webpack-dev-server": "^4.15.2"
+        "webpack-cli": "^7.3.3",
+        "webpack-dev-server": "^6.2.1"
     }
 }
